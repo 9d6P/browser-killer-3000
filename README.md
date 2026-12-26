@@ -8,6 +8,8 @@
 <a href="https://raw.githubusercontent.com/9d6P/browser-killer-3000/main/dist/Browser-Killer-v6.8.5-Firefox.zip"><img width="32%" src="assets/firefox.png" alt="Download Firefox 6.8.5 ZIP"></a>
 </p>
 
+<p align="center"><img src="assets/preview.webp" width="100%" alt="Browser Killer 3000 with a 90-minute countdown in Toxic, Dark Goth Neon and Infernal, from left to right"></p>
+
 An offline countdown for Brave, Chrome and Firefox. Drag the slider and the eye looks in the direction of travel. Release it for a new random glance. Click the top-left eye to check for updates using optional GitHub access. The notice disappears after three seconds or on your next click. Click the top-right eye to close the popup. The countdown keeps running. Click the title in the popup to cycle between Toxic, Dark Goth Neon and Infernal. The toolbar eye turns grey when idle, red while running and green when paused.
 
 On the first popup opening of a browser session, five eyes glance around independently for 1.5 seconds. During a countdown they settle into slower glances. Closing the popup, pausing or stopping ends the animation. Reduced motion skips the effect.
