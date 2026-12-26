@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Browser Killer 3000</title>
+<link rel="stylesheet" href="popup.css">
+<body><canvas width="448" height="560" aria-hidden="true"></canvas><button id="theme" title="Change theme" aria-label="Change theme"></button>
+<button id="updates" type="button" title="Check for updates" aria-label="Check for updates"></button>
+<aside hidden id="notice" role="status"><span id="message"></span><button type="button" hidden id="downloads">Download</button></aside>
+<button id="dismiss" type="button" title="Close popup" aria-label="Close popup"></button>
+<div id="label"></div><div id="clock" role="timer"></div><div id="digits" aria-hidden="true"></div>
+<input type="range" id="minutes" min="1" max="360" step="1" value="30" aria-label="Duration">
+<span hidden id="amount"></span><button id="toggle" disabled>START</button><button id="pause" disabled title="Pause">Ⅱ</button>
+<div id="info"><span id="status" role="status"></span> <b id="close"></b></div>
+<script src="skin.js"></script><script src="popup.js"></script></body></html>

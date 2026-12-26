@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "optional_host_permissions": ["https://raw.githubusercontent.com/*"],
+  "name": "Browser Killer 3000",
+  "version": "6.8.5",
+  "description": "close browser windows after a countdown - qdbp",
+  "permissions": [
+    "alarms",
+    "storage"
+  ],
+  "background": {
+    "scripts": [
+      "timer-worker.js"
+    ],
+    "persistent": false
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Browser Killer 3000",
+    "default_icon": {
+      "16": "off-16.png",
+      "32": "off-32.png",
+      "48": "off-48.png",
+      "128": "off-128.png"
+    }
+  },
+  "icons": {
+    "16": "off-16.png",
+    "32": "off-32.png",
+    "48": "off-48.png",
+    "128": "off-128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "browser-killer@qdbp",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

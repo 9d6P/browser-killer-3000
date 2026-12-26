@@ -1,0 +1,17 @@
+body{position:relative;width:448px;height:560px;margin:0;background:black;color:white}
+canvas{display:block}
+button,input{position:absolute;box-sizing:border-box;margin:0;cursor:pointer;border:none;color:transparent;background:transparent}
+button:focus-visible,body:has(#minutes:focus-visible) canvas{outline:2px solid white;outline-offset:-3px}
+button:disabled{cursor:default}
+#theme{left:32px;top:51px;width:354px;height:71px}
+#dismiss{top:10px;right:13px;width:44px;height:44px;border-radius:50%}
+#minutes{left:41px;top:286px;width:361px;height:40px;appearance:none;opacity:0}
+input::-webkit-slider-thumb{appearance:none;width:40px;height:40px}
+input::-moz-range-thumb{width:40px;height:40px;border:none}
+#toggle,#pause{top:345px;height:141px;width:198px;left:22px}
+#pause{left:227px}
+#clock,#info,#label,#digits{position:absolute;top:0;clip-path:inset(100%);pointer-events:none}
+#updates{top:10px;left:13px;width:44px;height:44px;border-radius:50%}
+#notice{position:absolute;z-index:2;top:55px;left:12px;max-width:380px;padding:9px 12px;background:#120e15;color:#fff6d9;border:1px solid #baa990;border-radius:7px;font:14px/1.4 system-ui}
+#downloads{position:static;color:#ffe181;font:inherit;padding:0 0 0 6px;text-decoration:underline}
+#downloads::after{content:"";position:absolute;inset:0}
